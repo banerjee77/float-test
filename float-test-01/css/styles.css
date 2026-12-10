@@ -14,3 +14,10 @@ header,footer {
     border: 2px solid grey;
     float: left;
 }
+
+.two {
+    height: 300px;
+    border: 2px solid gray;
+    width: 50%;
+    float: left;
+}

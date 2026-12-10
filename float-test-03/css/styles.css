@@ -5,4 +5,19 @@
 header, footer {
     height: 100px;
     border: 1px solid gray;
+    clear: both;
+}
+
+#one, #three, #four {
+    height: 400px;
+    width: 20%;
+    border: 1px solid gray;
+    float: left;
+}
+
+#two {
+    height: 400px;
+    width: 40%;
+    border: 1px solid gray;
+    float: left;
 }

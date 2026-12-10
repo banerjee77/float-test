@@ -5,4 +5,17 @@
 header, footer {
     height: 100px;
     border: 1px solid gray;
+    clear: both;
+}
+
+#top {
+    height: 200px;
+    border: 1px solid gray;
+}
+
+#bottom-one {
+    height: 300px;
+    border: 1px solid gray;
+    width: 30%;
+    float: left;
 }

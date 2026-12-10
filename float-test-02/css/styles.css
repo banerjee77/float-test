@@ -19,3 +19,10 @@ header, footer {
     width: 30%;
     float: left;
 }
+
+#bottom-two {
+    height: 300px;
+    border: 1px solid gray;
+    width: 70%;
+    float: left;
+}
